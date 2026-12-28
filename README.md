@@ -3,13 +3,13 @@
 Shows your active local VPN IPv4 address in the top bar, click to copy, a clone of the Kali Linux panel feature for other distros using GNOME. Each watched interface that is up gets its own click-to-copy item. The item disappears when no VPN is connected.
 ### Compatibility
 
-- **GNOME Shell 45–48** (Ubuntu 23.10+, Fedora 39+, Debian 13, Arch, …).
-- Works on **both X11 and Wayland**.
-- GNOME only — not Xfce/KDE/etc.
-- Needs only `iproute2` (the `ip` command); clipboard uses GNOME's built-in `St.Clipboard`, so no `xclip`/`wl-copy` required.
+- GNOME Shell 45 to 48 (Ubuntu 23.10+, Fedora 39+, Debian 13, Arch, …).
+- Works on both X11 and Wayland.
+- GNOME only, not Xfce/KDE/etc.
+- Needs only `iproute2` and GNOME's built-in `St.Clipboard`.
 ### Install
 
-Download `vpnip-extension.zip`
+Download ZIP: [`vpnip-extension.zip`](https://github.com/cac3r/vpnip_gnome_extension/blob/main/vpnip-extension.zip)
 
 Install:
 
